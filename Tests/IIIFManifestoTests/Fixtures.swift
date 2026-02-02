@@ -1,0 +1,73 @@
+import Foundation
+
+/// Fixture file names matching the manifests.js structure from manifesto.js
+enum Fixtures {
+    static let manifestMap: [String: String] = [
+        "4": "4",
+        "aarau": "aarau",
+        "annotationdimensions": "annotation-dimensions",
+        "anzacbulletin": "anzacbulletin",
+        "audio": "audio",
+        "auth-clinical": "auth-clinical",
+        "bookofremembrance": "book-of-remembrance",
+        "biocrats": "biocrats",
+        "canvasMetadata": "canvas-metadata",
+        "cardiganshire": "cardiganshire",
+        "cats": "cats",
+        "chemistdruggist": "chemistdruggist",
+        "collectionwiththumbnail": "collection-with-thumbnail",
+        "correspondance": "correspondance",
+        "defaultlabel": "default-label",
+        "emptymemberscollection": "empty-collection",
+        "herbal": "herbal",
+        "horriblemurders": "horriblemurders",
+        "illustrationsofchina": "illustrationsofchina",
+        "lunchroommanners": "lunchroom-manners",
+        "logo": "logo",
+        "looseends": "loose-ends",
+        "manifestwiththumbnail": "manifest-with-thumbnail",
+        "members": "members",
+        "memberscollection": "members-collection",
+        "membersranges": "members-ranges",
+        "multivaluerangemetadata": "multi-value-range-metadata",
+        "nested-bottom": "nested-bottom",
+        "nested-middle": "nested-middle",
+        "nested-top": "nested-top",
+        "ngaHighlights": "nga-highlights",
+        "plato": "plato",
+        "potterselectric": "potterselectric",
+        "pseudoalbert": "pseudoalbert",
+        "pres3": "pres3",
+        "pres33d": "pres3-3d",
+        "pres3avbasic": "pres3-av-basic",
+        "pres3collection": "pres3-collection",
+        "pres3collection2": "pres3-collection2",
+        "pres3collection3": "pres3-collection3",
+        "pres3collection4": "pres3-collection4",
+        "pres3pdf": "pres3-pdf",
+        "qatarRightToLeft": "qatar-right-to-left",
+        "getResource": "get-resource",
+        "requiredstatement": "required-statement",
+        "rhul": "rhul",
+        "riksarkivetscblarge": "riksarkivetscblarge",
+        "scroll": "scroll",
+        "storyofwellcome": "storyofwellcome",
+        "tankeryshouse": "tankeryshouse",
+        "presentation2Paging": "presentation2-paging",
+        "presentation3Paging": "presentation3-paging",
+        "translations": "translations",
+        "wellcomeapocalypse": "wellcomeapocalypse",
+        "witnesstopeter": "witnesstopeter",
+        "wunder": "wunder",
+        "deephierarchytop": "deephierarchytop",
+        "sctagracilis": "sctagracilis",
+        "riksmuseumimageapiv3thumbnails": "riksmuseum-image-api-v3-thumbnails",
+        "v3ProviderNoLogo": "YaleCanterburyTalesV3ProviderNoLogo",
+        "pres3AnnotationsEmbedded": "pres3-annotations-embedded"
+    ]
+
+    /// Get fixture file name by key
+    static func fileName(for key: String) -> String {
+        return manifestMap[key] ?? key
+    }
+}
